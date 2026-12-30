@@ -12,6 +12,7 @@ Claude, Cursor, Codex, VS Code or your own script can see a window, click, type,
 [![Node](https://img.shields.io/badge/Node-20%2B-blue?style=flat-square)](https://nodejs.org)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20x64-blue?style=flat-square)](#limits)
 [![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
+[![computer-use MCP server on Glama](https://glama.ai/mcp/servers/vibheksoni/chatgpt-computer-use-mcp/badges/score.svg)](https://glama.ai/mcp/servers/vibheksoni/chatgpt-computer-use-mcp)
 
 [Install](#install) | [Tools](#mcp-tools) | [SDK](#javascript-sdk) | [Settings](#settings) | [How it works](#how-it-works) | [Limits](#limits)
 
@@ -80,6 +81,8 @@ Then ask your agent for something like "open Paint and draw a rocket".
 
 Most actions take `look: true` to return a fresh screenshot in the same call. Menus and dropdowns that open in their own
 window come back as a second screenshot.
+
+You can also browse the tools and their settings on [Glama](https://glama.ai/mcp/servers/vibheksoni/chatgpt-computer-use-mcp).
 
 ## JavaScript SDK
 
